@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Local environment/secrets
+.env
+
+# Local artifacts
+c42d0ec1e6e11801/

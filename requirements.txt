@@ -1,0 +1,9 @@
+vanna[gemini,sqlite]>=2.0.0
+google-genai
+fastapi
+uvicorn[standard]
+plotly
+pandas
+python-dotenv
+requests
+openai
